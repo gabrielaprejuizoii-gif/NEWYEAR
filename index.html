@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Year in Review: What We've Achieved & What's Next?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#faf6ef;--card:#fffdf9;--ink:#2e2a26;--soft:#6f675d;--line:#e4dccd;--sage:#8aa08a;--sagebg:#e8eee4;--blue:#8199ad;--bluebg:#e5ecf1;--plum:#9b7b8e;--plumbg:#efe5ea;--sand:#d9c7a3;--sandbg:#f3ead8;--serif:'Newsreader',Georgia,serif;--sans:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;margin:0}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:.5rem}h3{font-size:1.35rem;margin:1.6rem 0 .6rem}
+p{margin:.5rem 0}.lead{font-family:var(--serif);font-size:1.2rem;color:var(--soft);max-width:60ch}
+nav{position:sticky;top:0;z-index:20;background:rgba(250,246,239,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;gap:.2rem;overflow-x:auto;padding:.5rem 1rem;max-width:1100px;margin:auto;scrollbar-width:none}
+nav a{white-space:nowrap;color:var(--soft);text-decoration:none;font-size:.85rem;padding:.3rem .75rem;border-radius:99px;transition:.2s}
+nav a:hover,nav a.on{background:var(--sandbg);color:var(--ink)}
+#bar{height:3px;background:var(--sage);width:0;transition:width .4s}
+main{max-width:1000px;margin:auto;padding:0 1.2rem}
+section{padding:4.5rem 0 1.5rem;border-bottom:1px dashed var(--line)}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;border:0;position:relative}
+.hero h1{font-size:clamp(3.2rem,11vw,7.5rem);letter-spacing:-.03em;font-style:italic}
+.hero .tag{font-family:var(--serif);font-size:clamp(1.2rem,2.5vw,1.6rem);max-width:34ch;margin:1.4rem 0;color:var(--soft)}
+.stamp{position:absolute;right:0;top:12%;width:120px;height:120px;border:1.5px solid var(--sand);border-radius:50%;display:grid;place-items:center;text-align:center;font-family:var(--serif);font-style:italic;color:var(--soft);transform:rotate(12deg);font-size:.95rem;line-height:1.2}
+@media(max-width:640px){.stamp{display:none}}
+.btn{font:500 1rem var(--sans);background:var(--ink);color:var(--paper);border:0;border-radius:99px;padding:.85rem 1.8rem;cursor:pointer;transition:transform .2s,background .2s;text-decoration:none;display:inline-block}
+.btn:hover{background:#4a433b;transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}.btn.sm{padding:.45rem 1rem;font-size:.88rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1.5rem}
+.panel.sage{background:var(--sagebg);border-color:#d3ddd0}.panel.blue{background:var(--bluebg);border-color:#d0dce5}.panel.plum{background:var(--plumbg);border-color:#e3d3db}.panel.sand{background:var(--sandbg);border-color:#e8dcc0}
+.f{display:block;margin:1rem 0}.f span{display:block;font-family:var(--serif);font-size:1.08rem;margin-bottom:.3rem}
+textarea,input[type=text],select{width:100%;font:inherit;color:var(--ink);background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:14px;padding:.7rem .9rem;transition:border .2s,box-shadow .2s}
+textarea{resize:vertical;min-height:84px}textarea:focus,input:focus,select:focus,[contenteditable]:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(129,153,173,.25)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}.three input{text-align:center;font-family:var(--serif);font-size:1.4rem;font-style:italic;padding:1rem .5rem}
+.formula{font-family:var(--serif);font-size:1.5rem;text-align:center;padding:1rem;background:var(--card);border:1px solid var(--line);border-radius:18px;margin:1rem 0}
+.formula b{font-weight:500;border-bottom:2px solid var(--sage)}.formula.f2 b{border-color:var(--plum)}
+.ex{list-style:none;padding:0;margin:.5rem 0}.ex li{padding:.4rem 0 .4rem 1rem;border-left:2px solid var(--sand);margin:.4rem 0;font-family:var(--serif);font-size:1.1rem}
+.ex em{color:var(--soft);font-size:.9rem;font-family:var(--sans);font-style:normal;display:block}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:1rem}@media(max-width:640px){.vs,.three{grid-template-columns:1fr}.three{grid-template-columns:1fr}}
+.note{font-size:.92rem;color:var(--soft);border-left:3px solid var(--plum);padding:.2rem 0 .2rem .9rem;margin:1rem 0}
+.board{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.cat h3{margin-top:0}.cat ul{padding-left:1.1rem;color:var(--soft);font-size:.92rem;margin:.3rem 0 .8rem}
+.cards{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:.8rem}
+.sticky{flex:1 1 140px;min-height:80px;background:#fffbe9;border:1px solid var(--line);border-radius:6px 6px 14px 6px;padding:.6rem .7rem;font-family:var(--serif);font-size:1.05rem;position:relative;box-shadow:0 2px 0 rgba(0,0,0,.04);animation:pop .3s}
+.sticky:nth-child(2n){transform:rotate(1.2deg);background:#f1f6ee}.sticky:nth-child(3n){transform:rotate(-1deg);background:#f6eff3}
+.sticky .x{position:absolute;top:2px;right:6px;border:0;background:none;cursor:pointer;color:var(--soft);font-size:1rem}
+@keyframes pop{from{transform:scale(.85);opacity:0}}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:860px}th{font:600 .85rem var(--sans);text-align:left;padding:.7rem;background:var(--sandbg);border-bottom:1px solid var(--line)}
+th:nth-child(2),td:nth-child(2){background-color:rgba(232,238,228,.45)}th:nth-child(3),td:nth-child(3){background-color:rgba(229,236,241,.45)}
+td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:0;vertical-align:top}td textarea,td input,td select{border:0;border-radius:0;background:transparent;min-height:56px;height:100%}td.a{font-family:var(--serif);font-size:1.05rem;padding:.2rem 0}
+td .rm{border:0;background:none;color:var(--soft);cursor:pointer;padding:.5rem}
+select.p-High{color:#9a4b5a;font-weight:600}select.p-Medium{color:#8a7430;font-weight:600}select.p-Low{color:#4d7a58;font-weight:600}
+.letter{background:#fffef8;border:1px solid var(--sand);border-radius:6px 22px 6px 22px;padding:2rem clamp(1rem,4vw,3rem);background-image:repeating-linear-gradient(transparent,transparent 31px,#efe6d3 32px);box-shadow:0 14px 30px -18px rgba(90,70,40,.4)}
+.letter h3{font-size:2rem;font-style:italic;margin-top:0}.letter textarea{background:transparent;border:0;border-bottom:1px solid #efe6d3;border-radius:0;line-height:32px;min-height:140px}
+.sk{display:grid;grid-template-columns:1fr;gap:.4rem}.rate{display:flex;align-items:center;gap:1rem}.rate input{flex:1;accent-color:var(--sage)}.rate output{font:500 2rem var(--serif);width:2.2ch;text-align:center}
+.wc{font-size:.85rem;color:var(--soft);text-align:right}.wc.ok{color:#4d7a58}
+.quote{font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,3vw,2rem);text-align:center;max-width:26ch;margin:2rem auto;line-height:1.3}
+#out{white-space:pre-wrap;font:.9rem/1.6 var(--sans);background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.2rem;max-height:420px;overflow:auto}
+.row{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+footer{padding:3rem 1rem;text-align:center;color:var(--soft);font-family:var(--serif);font-style:italic}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{nav,.btn,.row,.sticky .x,.no-print,.stamp{display:none!important}body{background:#fff}section{break-inside:avoid-page;padding-top:1.5rem}.hero{min-height:0}.panel,.letter{box-shadow:none}textarea{border:1px solid #ccc;overflow:visible}}
+</style>
+</head>
+<body>
+<nav><div id="bar"></div><div class="in" id="nav"></div></nav>
+<main>
+
+<section class="hero" id="welcome" data-t="Welcome">
+  <div class="stamp">December<br>2026<br>· ·</div>
+  <h1>A Year<br>in Review</h1>
+  <p class="tag">Every year leaves us with something: memories, lessons, challenges, and versions of ourselves we didn't know we could become.</p>
+  <p class="lead">Hi, Isabella. This is not a test. It's a quiet hour to look back at 2026, notice how much you have grown, and decide what comes next, while practising the English you already have. Write honestly, write imperfectly, and take your time.</p>
+  <p class="note no-print">Your answers stay in this page only while it is open. Before you close it, use <strong>Download</strong> or <strong>Print</strong> in the last section.</p>
+  <div class="row"><a class="btn" href="#looking-back">Let's reflect</a></div>
+</section>
+
+<section id="looking-back" data-t="Looking back">
+  <h2>Looking back: how was your year?</h2>
+  <p class="lead">Think of this as a conversation with yourself over coffee. Short answers are welcome. So are long ones.</p>
+  <div class="panel sand" style="margin-top:1.5rem">
+    <h3 style="margin-top:0">If you had to describe 2026 in three words…</h3>
+    <div class="three"><input type="text" data-l="2026 in three words (1)" placeholder="word one"><input type="text" data-l="2026 in three words (2)" placeholder="word two"><input type="text" data-l="2026 in three words (3)" placeholder="word three"></div>
+    <label class="f"><span>Why these three?</span><textarea data-l="Why these three words" placeholder="Maybe one of them surprised you…"></textarea></label>
+  </div>
+  <div class="grid" id="lb" style="margin-top:1rem"></div>
+  <div class="panel" style="margin-top:1rem">
+    <h3 style="margin-top:0">Highlight of the year <small style="font-family:var(--sans);font-size:.8rem;color:var(--soft)">(optional)</small></h3>
+    <p>Choose one moment you would put in a photo album. Describe it as if you were showing someone the picture.</p>
+    <textarea data-l="Highlight of the year" rows="4" placeholder="Where were you? Who was there? What do you remember most?"></textarea>
+  </div>
+</section>
+
+<section id="challenges" data-t="Challenges & wins">
+  <h2>Challenges &amp; achievements</h2>
+  <p class="lead">Both belong to the same story. Look at them side by side, without judging either.</p>
+  <div class="grid" style="margin-top:1.5rem">
+    <div class="panel plum"><h3 style="margin-top:0">A · The challenges I faced</h3>
+      <label class="f"><span>Personal</span><textarea data-l="Challenge: personal"></textarea></label>
+      <label class="f"><span>Professional</span><textarea data-l="Challenge: professional"></textarea></label>
+      <label class="f"><span>Emotional or routine-related</span><textarea data-l="Challenge: emotional / routine"></textarea></label>
+      <label class="f"><span>Learning difficulties</span><textarea data-l="Challenge: learning"></textarea></label>
+      <label class="f"><span>A moment that required courage or persistence</span><textarea data-l="Challenge: courage / persistence"></textarea></label>
+    </div>
+    <div class="panel sage"><h3 style="margin-top:0">B · What I've accomplished</h3>
+      <label class="f"><span>Professional achievements</span><textarea data-l="Achievement: professional"></textarea></label>
+      <label class="f"><span>Personal milestones and new experiences</span><textarea data-l="Achievement: personal / new experiences"></textarea></label>
+      <label class="f"><span>Skills developed and habits established</span><textarea data-l="Achievement: skills / habits"></textarea></label>
+      <label class="f"><span>Progress in English</span><textarea data-l="Achievement: English"></textarea></label>
+      <label class="f"><span>Small victories nobody noticed (except you)</span><textarea data-l="Achievement: small victories"></textarea></label>
+    </div>
+  </div>
+  <div class="grid" style="margin-top:1rem">
+    <div class="panel"><label class="f" style="margin:0"><span style="font-size:1.25rem">Something I once thought I couldn't do, but eventually did…</span><textarea data-l="Something I once thought I couldn't do, but eventually did"></textarea></label></div>
+    <div class="panel"><label class="f" style="margin:0"><span style="font-size:1.25rem">Something I'm still working on…</span><textarea data-l="Something I'm still working on"></textarea></label></div>
+  </div>
+  <p class="note">Progress doesn't require perfection. "Still working on it" is a perfectly good place to be.</p>
+</section>
+
+<section id="present-perfect" data-t="Present Perfect">
+  <h2>Grammar recall: Present Perfect</h2>
+  <p class="lead">We use the Present Perfect to connect the past with the present: experiences, achievements and developments whose result or relevance is still with us today.</p>
+  <div class="formula"><b>Subject</b> + <b>have / has</b> + <b>past participle</b></div>
+  <div class="grid">
+    <div class="panel sage"><h3 style="margin-top:0">Affirmative</h3><ul class="ex">
+      <li>I've learned how to deal with unexpected situations.</li><li>I've become more confident at work.</li><li>I've participated in international meetings.</li><li>I've improved my communication skills.</li><li>I've traveled to new places.</li><li>I've faced challenges that have taught me a lot.</li><li>I've made progress, even when I didn't notice it at first.</li></ul></div>
+    <div class="panel plum"><h3 style="margin-top:0">Negative &amp; questions</h3><ul class="ex">
+      <li>I haven't achieved everything I planned.</li><li>I haven't had enough time to focus on certain goals.</li><li>Have you learned anything unexpected this year?</li><li>What have you accomplished that makes you proud?</li></ul>
+      <p class="note">Useful signals: <i>this year, so far, already, yet, still, ever, never, lately, recently.</i></p></div>
+  </div>
+  <h3>Present Perfect or Past Simple?</h3>
+  <div class="vs">
+    <div class="panel blue"><strong>Present Perfect</strong> — the period is still connected to now, or the time is not specified.<ul class="ex"><li>I've learned a lot this year.<em>2026 is the period we're reflecting on, and the learning still matters today.</em></li></ul></div>
+    <div class="panel sand"><strong>Past Simple</strong> — a finished event at a specific time.<ul class="ex"><li>I traveled to Argentina in July.<em>"In July" closes the event. It's over.</em></li></ul></div>
+  </div>
+  <p class="note">A quick test: if you can add a specific past time (<i>in July, last week, in 2019</i>), use Past Simple. If you're talking about the year, your experience, or a result that still matters, use Present Perfect. Often you start with one and zoom in with the other: <i>"I've traveled a lot this year. I went to Salvador in March."</i></p>
+  <h3>My year in Present Perfect</h3>
+  <div class="panel" id="ppAct"></div>
+</section>
+
+<section id="future-continuous" data-t="Future Continuous">
+  <h2>Looking ahead: Future Continuous</h2>
+  <p class="lead">We use the Future Continuous for an action that will be <em>in progress</em> at a particular moment in the future, and to talk about expected activities and plans. It paints a picture of a moment, like a scene from a film.</p>
+  <div class="formula f2"><b>Subject</b> + <b>will be</b> + <b>verb-ing</b></div>
+  <div class="grid">
+    <div class="panel plum"><h3 style="margin-top:0">"In 2027, I will be…"</h3><ul class="ex">
+      <li>In 2027, I will be working on becoming a more confident English speaker.</li><li>By this time next year, I will be participating more actively in global meetings.</li><li>I will be expanding my professional vocabulary.</li><li>I will be having more conversations in English.</li><li>I will be exploring new opportunities.</li><li>I will be working towards my personal goals.</li></ul></div>
+    <div class="panel"><h3 style="margin-top:0">Future Simple vs. Future Continuous</h3>
+      <ul class="ex"><li>I will improve my English.<em>Future Simple: the focus is on the result, a decision or prediction.</em></li><li>I will be working on my English every week.<em>Future Continuous: the focus is on the activity unfolding over time.</em></li></ul>
+      <p class="note">Future Continuous is <strong>not</strong> a promise or a SMART goal. It doesn't say you've committed to something. It describes what you expect to be doing at that point in time.</p></div>
+  </div>
+  <h3>A day in my future</h3>
+  <div class="panel blue" id="fcAct"><p style="font-family:var(--serif);font-size:1.25rem;margin-top:0">Imagine it's December 2027. What will you be doing? What will your life look like?</p></div>
+</section>
+
+<section id="vision" data-t="Vision board">
+  <h2>Brainstorming: my 2027 vision board</h2>
+  <p class="lead">No rules here. Skip what doesn't speak to you. In each space, type an idea and press <strong>Add</strong>. Each one becomes a note you can edit or remove.</p>
+  <div class="board" id="board" style="margin-top:1.5rem"></div>
+</section>
+
+<section id="tracker" data-t="Where I am">
+  <h2>Where I am &amp; where I want to be</h2>
+  <p class="lead">A personal progress tracker. Click any cell to write. Add rows for anything that matters to you.</p>
+  <div class="tw" style="margin-top:1.5rem"><table><thead><tr><th style="width:140px">Area</th><th>What I've achieved</th><th>What I still want to achieve</th><th style="width:120px">Priority</th><th>First step</th><th style="width:40px"></th></tr></thead><tbody id="tb"></tbody></table></div>
+  <div class="row"><button class="btn sm ghost" id="addRow">+ Add a row</button></div>
+</section>
+
+<section id="letter" data-t="Letter">
+  <h2>A letter to my future self</h2>
+  <p class="lead">Imagine you'll open this on the last day of 2027.</p>
+  <div class="grid" style="margin:1.5rem 0">
+    <div class="panel sand"><strong>Questions to guide you</strong><ul class="ex"><li>What do you hope you will have accomplished?</li><li>What do you hope you will have learned?</li><li>What do you want to remember when things get difficult?</li><li>What advice would you give your future self?</li><li>What do you hope you will be proud of?</li></ul></div>
+    <div class="letter"><h3>Dear Future Me,</h3><textarea data-l="Letter to my future self" rows="9" placeholder="Write freely. It doesn't have to be polished."></textarea><p style="text-align:right;font-family:var(--serif);font-style:italic;margin:0">With love, Isabella — December 2026</p></div>
+  </div>
+</section>
+
+<section id="homework" data-t="Homework">
+  <h2>Homework: the person I was, the person I am, the person I'm becoming</h2>
+  <p class="lead">A personal year-end self-evaluation in four parts. Be specific and be kind.</p>
+  <h3>Part 1 · English learning reflection</h3><div class="panel" id="hw1"></div>
+  <h3>Part 2 · Skills self-assessment</h3><p>Rate each skill from 1 to 10, then explain your choice and what would help.</p><div class="grid" id="hw2"></div>
+  <h3>Part 3 · Written reflection</h3>
+  <div class="panel sage"><p style="font-family:var(--serif);font-size:1.25rem;margin-top:0">"How My English Has Evolved and What I Want to Achieve in 2027" <small style="font-family:var(--sans)">(250–350 words)</small></p>
+    <ul class="ex"><li>Present Perfect for achievements and experiences.</li><li>Past Simple for specific events.</li><li>Future Continuous for what you expect to be doing in 2027.</li><li>Personal and professional examples, plus your main priorities for next year.</li></ul>
+    <textarea id="essay" data-l="Written reflection (250–350 words)" rows="14" placeholder="Start with one clear sentence…"></textarea><div class="wc" id="wc">0 words</div></div>
+  <h3>Part 4 · Voice note</h3>
+  <div class="panel plum"><p style="font-family:var(--serif);font-size:1.25rem;margin-top:0">"A Message to My Future Self" <small style="font-family:var(--sans)">(3–5 minutes)</small></p>
+    <p>Record it on your phone or computer and send it to your teacher. Talk naturally. Use a few notes, not a script. Cover:</p>
+    <ul class="ex"><li>Your biggest achievement this year.</li><li>Your biggest lesson.</li><li>What you want to change.</li><li>What you will be working on in 2027.</li><li>How you hope to feel one year from now.</li></ul>
+    <label class="f"><span>Notes for my voice note (keywords only!)</span><textarea data-l="Voice note: keywords" placeholder="Bullet points, not sentences."></textarea></label></div>
+</section>
+
+<section id="summary" data-t="Summary" style="border:0">
+  <h2>My year, in one place</h2>
+  <p class="lead">Everything you wrote is collected below. Copy it, download it, or print it before you close this page.</p>
+  <div class="panel" style="margin:1.5rem 0"><strong id="pct">0% completed</strong><div style="height:8px;background:var(--line);border-radius:9px;margin-top:.5rem;overflow:hidden"><div id="pbar" style="height:100%;width:0;background:var(--sage);transition:width .4s"></div></div></div>
+  <div class="row"><button class="btn" id="gen">Build my summary</button><button class="btn ghost" id="copy">Copy text</button><button class="btn ghost" id="dl">Download .txt</button><button class="btn ghost" onclick="print()">Print / save as PDF</button></div>
+  <div id="out">Press “Build my summary” to see your answers here.</div>
+  <p class="quote">You don't need to have everything figured out. You just need to recognize how far you've come and decide where you want to go next.</p>
+</section>
+</main>
+<footer>Thank you for taking the time. See you in 2027.</footer>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const T=(l,ph='',rows=3)=>`<label class="f"><span>${l}</span><textarea rows="${rows}" data-l="${l.replace(/"/g,'&quot;')}" placeholder="${ph}"></textarea></label>`;
+const mount=(id,arr)=>$(id).insertAdjacentHTML('beforeend',arr.join(''));
+mount('#lb',[
+ ["What was the most memorable moment of your year?","A scene, a place, a person…"],["What was the biggest challenge you faced?"],["What accomplishment are you particularly proud of?"],["What surprised you about yourself?"],["What did you learn about yourself this year?"],["Was there anything you wish you had done differently?","No regrets required. Just honesty."],["What experience changed your perspective on something?"],["What are you grateful for?","Big things, tiny things, anything."]
+].map(q=>`<div class="panel">${T(q[0],q[1]||'',3)}</div>`));
+mount('#ppAct',[
+ '<h4 style="margin:0;font-family:var(--serif);font-weight:400;font-size:1.2rem">Write complete sentences with <i>have / has</i> + past participle.</h4>',
+ ...[1,2,3].map(i=>T(`I've accomplished… (${i}/3)`,"e.g. I've led my first presentation in English.",2)),
+ ...[1,2].map(i=>T(`I haven't managed to… yet (${i}/2)`,"e.g. I haven't had time to…",2)),
+ ...[1,2].map(i=>T(`I've learned… (${i}/2)`,'',2)),
+ T("One experience that has changed me","Try Present Perfect first, then add details in Past Simple.",4)]);
+mount('#fcAct',[
+ T("What will I be doing professionally?","In December 2027, I will be…",2),T("What will I be learning?","I will be studying…",2),T("How will I be using English?","I will be using English to…",2),T("Where will I be traveling?","I will be visiting…",2),T("What habits will I be developing?","I will be…every day / week.",2),T("A day in my future: describe a whole ordinary day in December 2027","At 8 a.m. I will be…",6)]);
+const cats=[["English","sage",["What do I want to communicate more confidently?","What professional vocabulary do I want to master?","What situations do I want to handle in English?"]],["Career","blue",["What professional opportunities do I want to pursue?","What skills do I want to develop?"]],["Personal growth","plum",["What habits do I want to build?","What do I want to learn?","What experiences do I want to have?"]],["Travel & experiences","sand",["Where do I want to go?","What new things do I want to experience?"]],["Just for me","",["What would make me genuinely happy?","What have I been postponing?","What do I want to do simply because I enjoy it?"]]];
+$('#board').innerHTML=cats.map((c,i)=>`<div class="panel cat ${c[1]}" data-cat="${c[0]}"><h3>${c[0]}</h3><ul>${c[2].map(q=>`<li>${q}</li>`).join('')}</ul><div class="cards"></div><div style="display:flex;gap:.5rem"><input type="text" placeholder="An idea…" aria-label="New idea for ${c[0]}"><button class="btn sm">Add</button></div></div>`).join('');
+function addCard(p,txt){const c=document.createElement('div');c.className='sticky';c.contentEditable=true;c.dataset.v='1';c.textContent=txt;const x=document.createElement('button');x.className='x';x.contentEditable=false;x.textContent='×';x.setAttribute('aria-label','Remove idea');x.onclick=()=>{c.remove();prog()};c.appendChild(x);$('.cards',p).appendChild(c);prog()}
+$$('.cat').forEach(p=>{const i=$('input',p),b=$('button',p),go=()=>{if(i.value.trim()){addCard(p,i.value.trim());i.value='';i.focus()}};b.onclick=go;i.onkeydown=e=>e.key==='Enter'&&go()});
+const areas=['English','Career','Personal growth','Travel & experiences','Other'];
+function row(a=''){const tr=document.createElement('tr');tr.innerHTML=`<td class="a"><input type="text" data-r="Area" value="${a}" aria-label="Area"></td><td><textarea data-r="Achieved" aria-label="Achieved"></textarea></td><td><textarea data-r="Still want" aria-label="Still want to achieve"></textarea></td><td><select data-r="Priority" aria-label="Priority"><option value="">—</option><option>High</option><option>Medium</option><option>Low</option></select></td><td><textarea data-r="First step" aria-label="First step"></textarea></td><td><button class="rm" aria-label="Remove row">✕</button></td>`;const s=$('select',tr);s.onchange=()=>s.className='p-'+s.value;$('.rm',tr).onclick=()=>{tr.remove();prog()};$('#tb').appendChild(tr)}
+areas.forEach(row);$('#addRow').onclick=()=>row();
+mount('#hw1',["How comfortable do you feel speaking English compared to the beginning of the year?","What can you do now that you couldn't do before?","What situations still make you feel insecure?","How has your professional English developed?","What grammar topics do you still struggle with?","How confident do you feel participating in Global Meetings?"].map(q=>T(q,'',3)));
+mount('#hw2',["Speaking fluency","Listening comprehension","Vocabulary range","Grammar accuracy","Writing skills","Pronunciation and clarity","Confidence in professional meetings","Ability to express opinions spontaneously"].map(s=>`<div class="panel sk"><strong style="font-family:var(--serif);font-size:1.2rem">${s}</strong><div class="rate"><input type="range" min="1" max="10" value="5" data-l="Score: ${s}" data-touch aria-label="${s} score"><output>5</output></div><label class="f" style="margin:.3rem 0"><span style="font-size:.95rem">Why this score?</span><textarea rows="2" data-l="${s}: why this score"></textarea></label><label class="f" style="margin:0"><span style="font-size:.95rem">What would help me improve?</span><textarea rows="2" data-l="${s}: what would help"></textarea></label></div>`));
+$$('input[type=range]').forEach(r=>r.oninput=()=>{r.nextElementSibling.textContent=r.value;r.dataset.set=1;prog()});
+$('#essay').oninput=e=>{const n=(e.target.value.trim().match(/\S+/g)||[]).length,w=$('#wc');w.textContent=n+' words'+(n>=250&&n<=350?' ✓ in range':' (aim for 250–350)');w.className='wc'+(n>=250&&n<=350?' ok':'')};
+// nav + progress
+const secs=$$('section');$('#nav').innerHTML=secs.map(s=>`<a href="#${s.id}">${s.dataset.t}</a>`).join('');
+const fields=()=>$$('textarea,input[type=text],select').filter(e=>!e.closest('.cat')||e.tagName!=='INPUT');
+function prog(){const f=fields().filter(e=>e.dataset.l||e.dataset.r),ranges=$$('input[type=range]'),cards=$$('.sticky').length;
+ const done=f.filter(e=>e.value.trim()).length+ranges.filter(r=>r.dataset.set).length+Math.min(cards,5),tot=f.length+ranges.length+5,p=Math.min(100,Math.round(done/tot*100));
+ $('#bar').style.width=p+'%';$('#pbar').style.width=p+'%';$('#pct').textContent=p+'% completed — no pressure, partial is fine'}
+document.addEventListener('input',prog);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>io.observe(s));
+// summary
+function build(){let t="A YEAR IN REVIEW — ISABELLA (2026)\n\n";
+ secs.forEach(s=>{let b='';
+  $$('[data-l]',s).forEach(e=>{if(e.type==='range'){if(e.dataset.set)b+=`• ${e.dataset.l.replace('Score: ','')}: ${e.value}/10\n`}else if(e.value.trim())b+=`• ${e.dataset.l}\n   ${e.value.trim().replace(/\n/g,'\n   ')}\n`});
+  $$('.cat',s).forEach(c=>{const k=$$('.sticky',c).map(x=>x.firstChild.textContent);if(k.length)b+=`• ${c.dataset.cat}: ${k.join(' / ')}\n`});
+  $$('#tb tr',s).forEach(tr=>{const v=$$('[data-r]',tr).map(x=>x.value.trim());if(v.slice(1).some(Boolean))b+=`• ${v[0]||'Row'} — achieved: ${v[1]||'-'} | still want: ${v[2]||'-'} | priority: ${v[3]||'-'} | first step: ${v[4]||'-'}\n`});
+  if(b)t+=`== ${s.dataset.t.toUpperCase()} ==\n${b}\n`});
+ t+='"You don\'t need to have everything figured out. You just need to recognize how far you\'ve come and decide where you want to go next."';return t}
+$('#gen').onclick=()=>{$('#out').textContent=build()};
+$('#copy').onclick=async e=>{const t=build();$('#out').textContent=t;try{await navigator.clipboard.writeText(t);e.target.textContent='Copied ✓'}catch(_){e.target.textContent='Select the text and copy manually'}setTimeout(()=>e.target.textContent='Copy text',2200)};
+$('#dl').onclick=()=>{const t=build();$('#out').textContent=t;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/plain'}));a.download='my-year-in-review-2026.txt';a.click()};
+// textareas grow with content
+document.addEventListener('input',e=>{if(e.target.tagName==='TEXTAREA'&&!e.target.closest('td')){e.target.style.height='auto';e.target.style.height=Math.max(e.target.scrollHeight,84)+'px'}});
+addEventListener('beforeunload',e=>{if($$('[data-l]').some(x=>x.value&&x.type!=='range')){e.preventDefault();e.returnValue=''}});
+prog();
+</script>
+</body>
+</html>
